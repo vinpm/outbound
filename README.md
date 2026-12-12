@@ -6,6 +6,12 @@ It is a static site with no build step and no server. Open `index.html` through 
 
 Some of what you see is measured and some is illustration: black hole visuals, exoplanet colours and the interstellar object models are impressions. The Method tab in the app says which is which.
 
+## Licence
+
+The application code in `index.html` is released under the MIT licence (see `LICENSE`).
+
+The data and images are not covered by it. Each keeps its own licence: the star files are CC BY-SA 4.0, and the terms for the planet catalogue, constellation figures, surface maps and the 3D library are listed under "Data and credits" below, with the required texts in `licences/` and `vendor/`.
+
 ## Files
 - `index.html` the app
 - `stars.json`, `planets.json`, `cons.json`, `vel.json` data
